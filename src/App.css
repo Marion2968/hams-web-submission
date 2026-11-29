@@ -1,0 +1,389 @@
+:root {
+  --hams-navy: #0f294a;
+  --hams-navy-mid: #163a66;
+  --hams-teal: #0d9488;
+  --hams-teal-dark: #0f766e;
+  --hams-amber: #d97706;
+  --hams-amber-bg: #fef3c7;
+  --hams-sky-bg: #e0f2fe;
+  --hams-mint-bg: #ccfbf1;
+  --hams-violet-bg: #ede9fe;
+  --hams-violet-text: #5b21b6;
+  --hams-surface: #f1f5f9;
+  --hams-card: #ffffff;
+  --hams-ink: #0f172a;
+  --hams-subink: #475569;
+  --hams-line: #cbd5e1;
+  --hams-danger: #dc2626;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--hams-surface);
+  background-image: radial-gradient(circle at top right, rgba(13, 148, 136, 0.12), transparent 42%),
+    radial-gradient(circle at bottom left, rgba(15, 41, 74, 0.1), transparent 45%);
+  color: var(--hams-ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.45;
+}
+
+/* Auth & Password Recovery */
+.hams-auth-wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.hams-card {
+  width: 100%;
+  max-width: 450px;
+  background: var(--hams-card);
+  border: 1px solid var(--hams-line);
+  border-top: 5px solid var(--hams-teal);
+  border-radius: 16px;
+  padding: 26px;
+  box-shadow: 0 14px 32px rgba(15, 41, 74, 0.1);
+}
+
+.hams-brand {
+  margin: 0 0 4px;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--hams-navy);
+  letter-spacing: -0.02em;
+}
+
+.hams-subtitle {
+  margin: 0 0 18px;
+  font-size: 0.94rem;
+  color: var(--hams-subink);
+}
+
+.hams-role-row,
+.hams-level-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.hams-role-btn {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1.5px solid var(--hams-navy);
+  background: #ffffff;
+  color: var(--hams-navy);
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.hams-role-btn.active {
+  background: var(--hams-navy);
+  color: #ffffff;
+}
+
+.hams-level-btn {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1.5px solid var(--hams-teal);
+  background: #ffffff;
+  color: var(--hams-teal-dark);
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.hams-level-btn.active {
+  background: var(--hams-teal);
+  color: #ffffff;
+}
+
+/* Form Controls */
+.hams-form {
+  display: grid;
+  gap: 12px;
+}
+
+.hams-input,
+.hams-select,
+.hams-textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1.5px solid var(--hams-line);
+  background: #ffffff;
+  color: var(--hams-ink);
+  font-size: 0.94rem;
+  font-family: inherit;
+}
+
+.hams-input:focus,
+.hams-select:focus,
+.hams-textarea:focus {
+  outline: none;
+  border-color: var(--hams-teal);
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.18);
+}
+
+/* Buttons */
+.hams-primary-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  background: var(--hams-navy);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.hams-primary-btn:hover {
+  background: var(--hams-navy-mid);
+}
+
+.hams-accent-btn {
+  padding: 9px 14px;
+  border: none;
+  border-radius: 10px;
+  background: var(--hams-teal);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.hams-accent-btn:hover {
+  background: var(--hams-teal-dark);
+}
+
+.hams-secondary-btn {
+  padding: 9px 14px;
+  border-radius: 10px;
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.hams-secondary-btn:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.hams-dash-wrap .hams-secondary-btn {
+  border-color: var(--hams-line);
+  background: #ffffff;
+  color: var(--hams-ink);
+}
+
+.hams-dash-wrap .hams-secondary-btn:hover {
+  background: var(--hams-surface);
+}
+
+.hams-link-btn {
+  margin-top: 12px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--hams-teal-dark);
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.hams-error {
+  margin: 10px 0 0;
+  color: var(--hams-danger);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Portal Layout */
+.hams-dash-wrap {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px 20px 52px;
+}
+
+.hams-topbar {
+  background: linear-gradient(120deg, var(--hams-navy) 0%, var(--hams-navy-mid) 62%, var(--hams-teal-dark) 100%);
+  color: #ffffff;
+  border-radius: 16px;
+  padding: 20px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+  box-shadow: 0 10px 24px rgba(15, 41, 74, 0.18);
+}
+
+.hams-topbar p {
+  margin: 5px 0 0;
+  color: #e2e8f0;
+  font-size: 0.92rem;
+}
+
+.hams-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Navigation Tabs */
+.hams-nav-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.hams-tab-btn {
+  padding: 9px 16px;
+  border-radius: 10px;
+  border: 1.5px solid var(--hams-line);
+  background: var(--hams-card);
+  color: var(--hams-ink);
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.hams-tab-btn.active {
+  background: var(--hams-navy);
+  border-color: var(--hams-navy);
+  color: #ffffff;
+}
+
+/* Panels & Filters */
+.hams-panel {
+  background: var(--hams-card);
+  border: 1px solid var(--hams-line);
+  border-radius: 16px;
+  padding: 18px 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 14px rgba(15, 41, 74, 0.05);
+}
+
+.hams-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.hams-filter-btn {
+  padding: 6px 13px;
+  border-radius: 999px;
+  border: 1.5px solid var(--hams-line);
+  background: #ffffff;
+  color: var(--hams-subink);
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.hams-filter-btn.active {
+  background: var(--hams-teal);
+  border-color: var(--hams-teal);
+  color: #ffffff;
+}
+
+/* List Cards */
+.hams-list {
+  display: grid;
+  gap: 12px;
+}
+
+.hams-item {
+  border: 1px solid var(--hams-line);
+  border-left: 5px solid var(--hams-teal);
+  border-radius: 12px;
+  padding: 14px 16px;
+  background: #ffffff;
+}
+
+.hams-item-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.hams-item h3 {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--hams-navy);
+}
+
+.hams-meta {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--hams-subink);
+}
+
+/* Badges */
+.hams-level-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: var(--hams-mint-bg);
+  color: var(--hams-teal-dark);
+  margin-right: 6px;
+}
+
+.hams-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: var(--hams-sky-bg);
+  color: var(--hams-navy);
+  margin-right: 6px;
+}
+
+.hams-sub-box {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: var(--hams-ink);
+  font-size: 0.9rem;
+}
+
+.hams-grade-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+  align-items: center;
+}
+
+.hams-score-input {
+  width: 88px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1.5px solid var(--hams-line);
+  font-weight: 600;
+  color: var(--hams-ink);
+}
